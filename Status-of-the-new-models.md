@@ -8,7 +8,7 @@ Has nearly everything.
 - Old UV map
 
 ### Maya file #2
-Reference file
+Reference file created from #1 without the animation frames
 
 ### Maya file #3
 Has the new uv map
