@@ -8,7 +8,7 @@ Has nearly everything.
 - Old UV map
 
 ### Maya file #2
-Reference file created from #1 without the animation frames
+Reference file created from #1 without the animation frames and with joint controls reset
 
 ### Maya file #3
 Has the new uv map
