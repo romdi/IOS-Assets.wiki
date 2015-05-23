@@ -19,13 +19,16 @@ Has the default pose, but not much more
 # What we did
 
 File #1 didn't include a symmetrical default pose we could use for adding new body parts and editing the uv map in a symmetrical way.
+
 File #2 was created by making a copy of #1, deleting all animation frames and resetting the joint controls.
+
 The controls were reset manually using File #4 as reference. We went through the controls manually and set the value of the controls in #4 as not every control could be set to a proper pose by just setting it to 0. Finding every control was difficult and the pose is still not 100% symmetrical. It's very close, but there seems to be at least one control which is still not identical to its counter part in #4.
 
 # What we need to do
 
 ### Merge the new uv map into the reference file
 The original UV map is fine in principle for a human model, but makes kit creation difficult with the way it's laid out.
+
 What we need is a UV map similar to FIFA and PES which allows us to use straight lines vertically and horizontally on the front, back and sleeves in Photoshop and have the lines show up straight in the game.
 
 ### Fix the bone enumeration
