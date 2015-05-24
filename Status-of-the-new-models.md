@@ -43,3 +43,6 @@ We have to discuss which the better strategy is.
 
 ### Configure the animations in the .qc file including blends
 We have to set the proper parameters in the .qc file and set up the blends so we can play an arm waving animation while playing the run animation etc..
+
+### Find a way to mirror animations
+Shot animations should be available for both feet
